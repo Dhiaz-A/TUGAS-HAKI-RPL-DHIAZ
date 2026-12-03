@@ -1,4 +1,4 @@
-# Tugas HAKI RPL Dhiaz - Stocketra
+# Tugas HAKI RPL Dhiaz 
 
 ## A. Identitas Produk Perangkat Lunak
 
@@ -11,9 +11,10 @@ Stocketra adalah website yang dibuat untuk membantu staf gudang Toko Ibu Niken R
 
 ### Hak Cipta (Copyright)
 <b>Objek Yang Dilindungi:</b><br>
-- Kode Sumber (Source Code) HTML dan CSS untuk frontend, serta Java Script untuk backend.<br>
-- Desain Antarmuka (UI/UX Design) pakai Alight Motion (layout, skema warna, ikon kustom).<br>
-- Dokumen Petunjuk Penggunaan (User Manual) format PDF.<br>
+- Kode Sumber (Source Code) HTML dan CSS untuk antarmuka pengguna (frontend) dan Java Script (backend).<br>
+- Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Alight Motion (file layout, skema warna, dan ikon kustom).
+<br>
+- Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stok barang.<br>
 <br>
 <b>Pernyataan Hak Cipta:</b><br>
 Hak Cipta &copy; 2026 oleh Dhiaz Asfrizal. Seluruh hak dilindungi undang-undang.
@@ -22,8 +23,10 @@ Hak Cipta &copy; 2026 oleh Dhiaz Asfrizal. Seluruh hak dilindungi undang-undang.
 <b>Nama Brand:</b> Stocketra<br>
 <br>
 <b>Logo & Elemen Visual:</b><br>
-Logo huruf S (simbol Stok) + ikon jendela (gudang). Perpaduan warna biru muda, cerah, dan tua buat kesan modern & profesional.<br>
+Logo berbentuk huruf S yang menjadi identitas website dan melambangkan kata Stok. Logo juga memiliki ikon menyerupai jendela yang menggambarkan bahwa ini merupakan website untuk mengelola stok barang di gudang. Perpaduan warna biru muda, biru cerah, dan biru tua memberikan kesan modern, profesional, dan futuristik.<br>
 <br>
-<img src="https://drive.google.com/file/d/1p0wreICjpgIR8if7qGCK9y2mq8nd5Scm/view?usp=sharing"></img>
+<img src="logo.jpeg" alt="Logo Stocketra" width="200"></img>
+
 <b>Fungsi Perlindungan:</b><br>
-Mencegah orang lain bikin website stok serupa dengan nama atau logo yang bikin bingung.
+Mencegah pengembang lain membuat website stok serupa dengan nama atau logo yang membingungkan konsumen.
+
